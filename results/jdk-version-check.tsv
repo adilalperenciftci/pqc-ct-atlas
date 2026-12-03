@@ -1,0 +1,6 @@
+source_or_runtime	version	ML_DSA.java	evidence
+OpenJDK GA source	jdk-21+35	absent	git cat-file -e returned 128
+OpenJDK 21u source	jdk-21.0.13.1+2	present	source SHA 7a7090bd432d6e8b4e6106593957513a84e7add4; introduction commit ae88cd99b00226bf1f237869865adcbe31b66503
+OpenJDK 24u source	jdk-24.0.2+12	present	file found in checked-out source
+OpenJDK 27u source	jdk-27.0.1.1+4	present	file found in checked-out source
+Installed OpenJDK 21u runtime	21.0.13.1+2	present	javap reports Classfile jrt:/java.base/sun/security/provider/ML_DSA.class; 20000 signatures completed

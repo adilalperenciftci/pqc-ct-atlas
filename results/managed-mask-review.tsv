@@ -1,0 +1,9 @@
+configuration	compiler	compiled_method	mask_line	mask_register	complement_register	mask_instruction	first_mask_and_line	first_mask_and_instruction	first_or_line	first_or_instruction	first_return_line	comparisons_using_mask	memory_using_mask
+jdk-runtime-jdk21-ML-KEM-default	C2	38916	40574	%r8d	%ebx	0x00007e09f042d0be: sarl $0x1f, %r8d	40595	0x00007e09f042d116: andl %r8d, %edx	40596	0x00007e09f042d119: orl %edx, %r9d	40664		
+jdk-runtime-jdk21-ML-KEM-off	C2	36463	38094	%r8d	%ecx	0x00007390e04231db: sarl $0x1f, %r8d	38107	0x00007390e0423213: andl %r8d, %r9d	38109	0x00007390e0423219: orl %r9d, %r11d	38134		
+jdk-runtime-jdk24-ML-KEM-default	C2	34432	35931	%r11d	%ecx	0x00007a5d28015db6: sarl $0x1f, %r11d	35952	0x00007a5d28015e0b: andl %r11d, %ebp	35953	0x00007a5d28015e0e: orl %ebp, %edi	36015		
+jdk-runtime-jdk24-ML-KEM-off	C2	35811	37375	%r8d	%ecx	0x000073999c01ac35: sarl $0x1f, %r8d	37388	0x000073999c01ac6e: andl %r8d, %r11d	37390	0x000073999c01ac73: orl %r11d, %edi	37414		
+jdk-runtime-jdk27-ML-KEM-default	C2	41711	43010	%r11d	%ebx	0x00007c87bbe1ff92: sarl $0x1f, %r11d	43031	0x00007c87bbe1ffe4: andl %r11d, %r9d	43032	0x00007c87bbe1ffe7: orl %r9d, %edi	43099		
+jdk-runtime-jdk27-ML-KEM-off	C2	36839	38026	%r8d	%ecx	0x000073b703e1ae5b: sarl $0x1f, %r8d	38039	0x000073b703e1ae90: andl %r8d, %r11d	38041	0x000073b703e1ae95: orl %r11d, %edx	38066		
+jdk-runtime-graalvm-ce-ML-KEM-default	Graal JVMCI	37377	38263	%r11d	%ecx	0x0000712b3e4640ce: sarl $0x1f, %r11d	38267	0x0000712b3e4640d9: andl %r11d, %edx	38268	0x0000712b3e4640dc: orl %edx, %eax	38462		
+jdk-runtime-graalvm-ce-ML-KEM-off	Graal JVMCI	38967	39853	%r11d	%ecx	0x0000734f46462cce: sarl $0x1f, %r11d	39857	0x0000734f46462cd9: andl %r11d, %edx	39858	0x0000734f46462cdc: orl %edx, %eax	40052		

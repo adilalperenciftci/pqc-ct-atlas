@@ -1,0 +1,9 @@
+configuration	compiled_method	norm_call_annotations	first_norm_call	following_branch	mapping
+jdk-runtime-jdk21-ML-DSA-default	60237	3	63137	63142	call/branch
+jdk-runtime-jdk21-ML-DSA-off	45139	3	46417	46422	call/branch
+jdk-runtime-jdk24-ML-DSA-default	41084	2	42863	42868	call/branch
+jdk-runtime-jdk24-ML-DSA-off	38597	3	42714	42719	call/branch
+jdk-runtime-jdk27-ML-DSA-default	46857	1	53077	53082	call/branch
+jdk-runtime-jdk27-ML-DSA-off	43942	1	44708	44713	call/branch
+jdk-runtime-graalvm-ce-ML-DSA-default	99873	1	108704	108709	call/branch
+jdk-runtime-graalvm-ce-ML-DSA-off	67556	1	75915	75920	call/branch

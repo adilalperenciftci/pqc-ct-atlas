@@ -1,0 +1,75 @@
+d=1 run=1
+idiv input=((i<<1)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=75 p50=78 p99=78 max=78(i=192)
+within_operand_iqr_cycles: p50=0 p99=0
+selected_medians: i0=75 i19=75 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=1 run=2
+idiv input=((i<<1)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=75 p50=78 p99=78 max=78(i=192)
+within_operand_iqr_cycles: p50=0 p99=3
+selected_medians: i0=75 i19=75 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=1 run=3
+idiv input=((i<<1)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=75 p50=78 p99=78 max=78(i=192)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=75 i192=78 i256=78 i512=75 i1024=78 i1664=78 i3328=78
+d=4 run=1
+idiv input=((i<<4)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=78 p50=78 p99=78 max=78(i=24)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=75 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=4 run=2
+idiv input=((i<<4)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=78 p50=78 p99=78 max=78(i=24)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=75 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=4 run=3
+idiv input=((i<<4)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=75 p50=78 p99=78 max=78(i=24)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=75 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=5 run=1
+idiv input=((i<<5)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=78 p50=78 p99=78 max=78(i=12)
+within_operand_iqr_cycles: p50=0 p99=0
+selected_medians: i0=75 i19=78 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=5 run=2
+idiv input=((i<<5)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=75 p50=78 p99=78 max=78(i=15)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=78 i192=75 i256=75 i512=75 i1024=75 i1664=78 i3328=75
+d=5 run=3
+idiv input=((i<<5)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=75 p50=78 p99=78 max=78(i=12)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=78 i192=78 i256=78 i512=78 i1024=78 i1664=75 i3328=78
+d=10 run=1
+idiv input=((i<<10)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=78 p50=78 p99=78 max=78(i=1)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=78 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=10 run=2
+idiv input=((i<<10)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=75 p50=78 p99=78 max=78(i=1)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=75 i192=75 i256=75 i512=78 i1024=78 i1664=75 i3328=78
+d=10 run=3
+idiv input=((i<<10)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=78 p50=78 p99=78 max=78(i=1)
+within_operand_iqr_cycles: p50=3 p99=3
+selected_medians: i0=75 i19=78 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=11 run=1
+idiv input=((i<<11)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=78 p50=78 p99=78 max=78(i=1)
+within_operand_iqr_cycles: p50=0 p99=0
+selected_medians: i0=75 i19=78 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=11 run=2
+idiv input=((i<<11)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=78 p50=78 p99=78 max=78(i=1)
+within_operand_iqr_cycles: p50=0 p99=3
+selected_medians: i0=75 i19=78 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78
+d=11 run=3
+idiv input=((i<<11)+1664)/3329 i=0..3328 samples_per_operand=127
+operand_median_cycles: min=75(i=0) p1=78 p50=78 p99=78 max=78(i=1)
+within_operand_iqr_cycles: p50=0 p99=0
+selected_medians: i0=75 i19=78 i192=78 i256=78 i512=78 i1024=78 i1664=78 i3328=78

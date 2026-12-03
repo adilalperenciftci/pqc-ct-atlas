@@ -1,0 +1,17 @@
+configuration	compiled_method	mask_line	mask_register	first_mask_and	first_or	first_return	mask_comparison	mask_address	status
+bc-release-jdk21-ML-KEM-default	37160	37202	%r9d	37232	37234	37295			reviewed direct mask use
+bc-release-jdk21-ML-KEM-off	35035	35077	%r9d	35097	35101	35196			reviewed direct mask use
+bc-release-jdk24-ML-KEM-default	36032	36073	%r9d	36103	36105	36162			reviewed direct mask use
+bc-release-jdk24-ML-KEM-off	32660	32701	%r9d	32721	32725	32820			reviewed direct mask use
+bc-release-jdk27-ML-KEM-default	39252	39296	%r9d	39326	39328	39396			reviewed direct mask use
+bc-release-jdk27-ML-KEM-off	34402	34446	%r9d	34466	34470	34565			reviewed direct mask use
+bc-release-graalvm-ce-ML-KEM-default	45810	45866	%r9d	45876	45878	45890			reviewed direct mask use
+bc-release-graalvm-ce-ML-KEM-off	46034	46090	%r9d	46100	46102	46114			reviewed direct mask use
+bc-main-jdk21-ML-KEM-default	36649	36691	%r9d	36721	36723	36784			reviewed direct mask use
+bc-main-jdk21-ML-KEM-off	35337	35379	%r9d	35399	35403	35498			reviewed direct mask use
+bc-main-jdk24-ML-KEM-default	35120	35161	%r9d	35191	35193	35250			reviewed direct mask use
+bc-main-jdk24-ML-KEM-off	34310	34351	%r9d	34371	34375	34470			reviewed direct mask use
+bc-main-jdk27-ML-KEM-default	37707	37751	%r9d	37781	37783	37851			reviewed direct mask use
+bc-main-jdk27-ML-KEM-off	35642	35686	%r9d	35706	35710	35805			reviewed direct mask use
+bc-main-graalvm-ce-ML-KEM-default	46228	46284	%r9d	46294	46296	46308			reviewed direct mask use
+bc-main-graalvm-ce-ML-KEM-off	45120	45176	%r9d	45186	45188	45200			reviewed direct mask use
